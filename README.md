@@ -14,3 +14,8 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+window.IGARAPRUMO_CONFIG = {
+  API_URL: "https://railway.app",
+  SUPABASE_URL: "https://supabase.co",
+  SUPABASE_ANON_KEY: "your_supabase_anon_key"
+};
